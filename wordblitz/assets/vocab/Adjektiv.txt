@@ -1,0 +1,475 @@
+nett	nice
+glücklich	happy
+zufrieden	satisfied
+ruhig	quiet
+spannend	exciting
+freundlich; unfreundlich	friendly; unfriendly
+erstaunt	astonished; amazed
+dynamisch	dynamic
+begeistert	enthusiastic
+tätig	active
+überrascht	surprised
+höfflich; unhöfflich	polite; impolite
+dankbar	gratefül
+fantasiereich	imaginative (واسع الخيال)
+ernst	serious
+fair	fair (عادل, منصف)
+klug; intelligent	clever; intelligent
+lustig	funny
+komisch	funny; comical; strange; odd
+reif	mature
+witzig	funny; witty
+froh	happy
+schlau
+dumm	clever
+stpid
+pünktlich	punctual
+traurig	sad
+feige	coward (lâche)
+sauer	angry
+seltsam, sonderbar	strange
+faul	lazy
+anstrengend	exhausting
+böse	evil
+schlimm	bad
+wütend	angry, furious
+allein	alone
+zornig	furious, angry
+langweilig; interessant	boring; interesting
+ärgerlich	annoying
+schrecklich	terrible
+beschäftigt	busy
+erschöpft	exhausted
+reich; arm	rich; poor
+weise	wise
+Lügner	liar
+Heuchler	hypocrite
+protzig	pretentious
+grausam	cruel
+friedlich	peaceful
+stolz	proud
+fleißig; faul	hardworking; lazy
+vorsichtig	careful
+süß	sweet
+bewusst	conscious, aware
+geizig	stingy (ba5il)
+großzügig	generous
+bescheiden	modest; humble
+gebrochen	broken
+verantwortlich	responsible
+verantwortungsbewusst	responsible
+schuldig	guilty
+Opfer	victim
+mutig	brave; courageous
+hochnäsig	arrogant
+erschrocken	frightened; scared
+spontan	spontaneous
+sparsam	economical (consumption)
+verschwiegen	discrete
+zuverlässig	reliable
+hilfsbereit	ready to help
+gebildet	educated
+ehrgeizig	ambitious
+streng	strict
+süchtig	addicted
+sorgfältig; vorsichtig	careful
+vorausschauend	forward-looking; predictive
+dumm; doof	stupid; dumb
+blöd	very stupid
+proaktiv
+proaktiv sein; um potenzielle Probleme zu erkennen und zu verhindern	proactive (استباقي);
+be proactive in identifying and preventing potential problems
+heftig	violent
+brutal	brutal
+robust	robust
+harsch	harsh (صارم)
+strikt	strict
+angewiesen	reliant; dependent
+gefühllos	insensitive
+fachlich	professional
+mehrsprachig	multilingual
+selbständig	independent; self-employed
+ehrenamtlich	voluntary
+angeklagt	accused
+freiwillig	voluntary
+Single	single
+ledig	single
+verliebt	in love (with)
+verlobt	engaged
+verlobte	fiancée
+verheiratet	married
+geschieden	divorced
+verwitwet	widowed
+jung	young
+alt	old
+groß	big; tall
+klein	little; small; short
+schön	beautiful; nice
+hasslich	ugly
+hübsch	pretty
+dick	fat
+dünn	skinny
+schlank	slim
+schmal	narrow; small
+stark	strong
+schwach	weak
+lang	long
+kurz	short
+langhaarig	long-haired
+kurzhaarig	short haired
+rund	round
+oval	oval
+blond	blond
+braun	brown
+kahl	bald (أصلع)
+blind	blind (أعمى)
+angenehm für	pleasant for
+angewiesen auf	reliant on
+ärgerlich auf	annoyed with
+ärgerlich über	annoyed about
+bekannt für	known for
+berühmt für	famous for
+besorgt über	worried about
+besorgt um	worried about
+beunruhigt über	worried about
+böse auf	angry at
+dankbar für	thankful for
+eifersüchtig auf	jealous of
+entsetzt über	horrified from
+erfreut über	pleased about
+froh über	happy about
+geeignet für	suitable for
+gespannt auf	looking forward to
+gewöhnt an	used to
+glücklich über	happy about
+leicht für	easy for
+neidisch auf	jealous of
+neugierig auf	curious about
+schädlich für	harmful for
+schwierig für	difficult for
+stolz auf	proud of
+traurig über	sad about
+typisch für	typical of
+ungeeignet für	unsuitable for
+unglücklich über	unhappy over
+verantwortlich für	responsible for
+verärgert über	annoyed about
+verliebt in	in love with
+wichtig für	important for
+wütend über	angry about
+zuständig für	in charge of
+erstaunt über	amazed about
+wütend auf	angry with
+Bestimmter Artikel:
+N: -e => der Junge Mann
+A: -en => den Jungen Mann
+D: -en => dem Jungen Mann
+G: -en => des Jungen Manns
+
+Unbestimmter Artikel:
+N: -er => ein Junger Mann
+A: -en => einen Jungen Mann
+D: -en => einem Jungen Mann
+G: -en => eines Jungen Manns
+
+Possesivartikel:
+N: -er => mein Junger Mann
+A: -en => meinen Jungen Mann
+D: -en => meinem Jungen Mann
+G: -en => meines Jungen Manns
+
+Ohne Artikel:
+N: -er => Junger Mann
+A: -en => Jungen Mann
+D: -em => Jungem Mann
+G: -en => Jungen Manns	Maskulin:
+N: Adj + er => Ausernahme (Bestimmter Artikel -e)
+A: Adj + en
+D: Adj + en => Ausernahme (Ohne Artikel -em)
+G: Adj + en
+Bestimmter Artikel:
+N: -e => die schöne Frau
+A: -e => die schöne Frau
+D: -en => der schönen Frau
+G: -en => der schönen Frau
+
+Unbestimmter Artikel:
+N: -e => eine schöne Frau
+A: -e => eine schöne Frau
+D: -en => einer schönen Frau
+G: -en => einer schönen Frau
+
+Possesivartikel:
+N: -e => meine schöne Frau
+A: -e => meine schöne Frau
+D: -en => meiner schönen Frau
+G: -en => meiner schönen Frau
+
+Ohne Artikel:
+N: -e => schöne Frau
+A: -e => schöne Frau
+D: -er => schöner Frau
+G: -er => schöner Frau	Feminin:
+N: Adj + e
+A: Adj + e
+D: Adj + en => Ausernahme (Ohne Artikel -er)
+G: Adj + en => Ausernahme (Ohne Artikel -er)
+Bestimmter Artikel:
+N: -e => das neue Kleid
+A: -e => das neue Kleid
+D: -en => dem neuen Kleid
+G: -en => des neuen Kleids
+
+Unbestimmter Artikel:
+N: -es => ein neues Kleid
+A: -es => ein neues Kleid
+D: -en => einem neuen Kleid
+G: -en => eines neuen Kleids
+
+Possesivartikel:
+N: -es => mein neues Kleid
+A: -es => mein neues Kleid
+D: -en => meinem neuen Kleid
+G: -en => meines neuen Kleids
+
+Ohne Artikel:
+N: -es => neues Kleid
+A: -es => neues Kleid
+D: -em => neuem Kleid
+G: -en => neuen Kleids	Neutral:
+N: Adj + es => Ausernahme (Bestimmter Artikel -e)
+A: Adj + es => Ausernahme (Bestimmter Artikel -e)
+D: Adj + en => Ausernahme (Ohne Artikel -em)
+G: Adj + en
+Bestimmter Artikel:
+N: -en => die alten Freunde
+A: -en => die alten Freunde
+D: -en => den alten Freunden
+G: -en => der alten Freunde
+
+Unbestimmter Artikel:
+N: -e => alte Freunde
+A: -e => alte Freunde
+D: -en => alten Freunden
+G: -er => alter Freunde
+
+Possesivartikel:
+N: -e => meine alte Freunde
+A: -e => meine alte Freunde
+D: -en => meinen alten Freunden
+G: -er => meiner alter Freunde
+
+Ohne Artikel:
+N: -e => alte Freunde
+A: -e => alte Freunde
+D: -en => alten Freunden
+G: -er => alter Freunde	Plural:
+N: Adj + e => Ausernahme (Bestimmter Artikel -en)
+A: Adj + e => Ausernahme (Bestimmter Artikel -en)
+D: Adj + en 
+G: Adj + er => Ausernahme (Bestimmter Artikel -en)
+heiß	hot
+kalt	cold
+warm	warm
+hitzig	heated
+sonnig	sunny
+wolkig	cloudy
+bewolkt	cloudy
+nebelig	foggy
+verregnet	rainy
+regnerisch	rainy
+stürmisch	stormy (عاصف)
+windig	windy
+nass	wet
+trocken	dry
+frisch	fresh
+schon	beautiful
+schlecht	bad
+wunderschön	very beautiful
+wunderbar; wundervoll	wonderful
+sauber	clean
+schmutzig; dreckig	dirty
+eklig	disgusting
+ekelhaft	disgusting
+gesund	healthy
+lecker	delicious
+breit	wide
+bequem; unbequem	comfortable; uncomfortable
+gefährlich	dangerous
+dicht	dense
+schwirig	difficult
+schwer	heavy
+leicht	easy
+leer	empty
+teuer; billig	expensive; cheap
+falsch; richtig	wrong; right
+ausgezeichnet	excellent
+weit; nah	far; near
+schnell; langsam	fast; slow
+kostentlos	free
+zahlreich	numerous
+fantastisch	fantastic
+nötig	necessary
+notwendig	necessary
+nützlich	useful
+ähnlich	similar
+wertvoll; wertlos	valuable; worthless
+günstig	favorable
+kaputt	broken
+gemischt	mixed
+dunkel; hell	dark; bright
+herzlich	cordial
+gültig	valid
+verfügbar	available
+zugänglich	accessible
+kurzfristig; langfristig	short term; long term
+wählbar	selectable
+auswählbar	selectable
+satt	full (after eating)
+eigen	own
+selbst	self
+verbleibend	remaining
+großartig	great
+steif	stiff (صلب)
+bezaubernd	charming
+verwirrt
+- ich bin verwirrt.
+- ich bin ein bisschen verwirrt.
+- deine Aussage hat mich verwirrt.
+- du hast mich verwirrt.	confused
+- I'm confused.
+- I'm a bit confused
+- your statement confused me.
+- you got me confused.
+durcheinander
+- Das Zimmer ist total durcheinander.
+- Er ist nach dem Unfall ganz durcheinander.
+- Meine Gedanken sind durcheinander.	confused, in disorder, mixed up, messy
+- The room is a complete mess.
+- He is completely confused after the accident.
+- My thoughts are all mixed up.
+verwirrend	confusing
+wunderbar, wundervoll	wonderful
+krank	sick, ill
+hungrig	hungry
+relevant	relevant
+erreichbar	reachable
+wahr	true, real
+eindeutig	clear
+frühzeitig	early
+einsehbar	visible
+versteckt	hidden
+mäßig;
+mäßige Geschwindigkeit	moderate;
+moderate speed
+der Sonderfall;
+in einem Sonderfall	special case;
+in a special case
+darauffolgend	subsequent
+gering	low, small
+vorhanden	present; existing; available
+kreisförmig	circular
+wartepflichtig	waitin
+reibungslos	smooth
+gängig	common
+solche	such
+manche	some
+dasselbe	the same thing
+sensationell	sensational (مثير)
+voll	full
+vollständig	complete
+ausführlich; detailliert	detailed
+spektakulär	spectacular (مذهل)
+vielfältig	diverse
+geeint	unified; united
+gegenseitig	mutual
+übrig	remaining; left over
+außergewöhnlich	extraordinary
+ansteckend	contagious
+übersichtlich	clear
+deutlich	clear
+widersprüchlich	contradictory (متناقض)
+eng	tight; close
+erfolgreich	successful
+gratis; kostenlos	free; no cost
+umsonst	free; vain
+ehemaliger; früherer	former (سابق)
+gegliedert	structured
+führend	leading role
+gesetzlich	legal (قانوني)
+bunt	colorful; multicolored
+berücksichtigt	considered; taken into account
+überfordert	overwhelmed (surmené)
+überlastet	overloaded
+einsam	lonely
+unfassbar	incomprehensible
+nachvollziehbar	comprehensible; understandable
+ordentlich	neat: orderly: tidy (مرتب)
+eigenständig	independent
+passend	suitable
+angemessen	appropriate
+beispielhaft	exemplary; as an example
+vergleichbar	comparable
+bisherige	previous; former
+bewusstlos	unconscious
+jetzig	current
+jeweilig	respective
+unsichtbar	invisible
+vorgesehen	scheduled
+würdig	worthy
+relativ	relatively
+abgelaufen	expired; out of date
+entsprechend	corresponding
+ungleich	unequal
+intuitiv	intuitive (حدسي)
+gezwungen	forced
+basierend auf + Dativ
+- Der Film ist basierend auf einer wahren Geschichte.
+- Basierend auf deinen Noten, wirst du die Prüfung bestehen.	based on sth
+- The movie is based on a true story.
+- Based on your grades, you will pass the exam.
+lauter
+- Er hat lauter Probleme.
+- Lauter Kinder waren auf dem Spielplatz.
+- Sie bringt lauter gute Ideen.	In this sense, „lauter" emphasizes that something consists entirely of one thing or type — often used in spoken language.
+„nothing but", „only", „just", „all"
+- He has nothing but problems.
+- There were only children on the playground.
+- She brings nothing but good ideas.
+frei sein	free, vacant, unoccupied, available
+frei haben, hat frei, hatte frei, hat frei gehabt.
+- Ich habe morgen frei.
+- Hast du am Wochenende frei?	"to have time off" or "to be off (from work or school)".
+- I have the day off tomorrow.
+- Are you free this weekend? / Do you have the weekend off?
+lautlos
+- Das Handy ist lautlos.
+- Die Katze bewegte sich lautlos durch das Zimmer.
+- Bitte stell dein Handy auf lautlos.
+- Mein Handy war auf lautlos.	"silent", "without sound", or "soundless".
+- The phone is on silent.
+- The cat moved silently through the room.
+- Please put your phone on silent.
+- My cell phone was on silent.
+überzeugt, überzeugt von 
+- Ich bin überzeugt, dass er die Wahrheit sagt.
+- Bist du wirklich überzeugt?
+- Sie war überzeugt von ihrer Idee.
+überzeugen
+- Er hat mich überzeugt.
+- Das Argument hat mich nicht überzeugt.	convinced, certain
+- I'm convinced that he is telling the truth.
+- Are you really convinced?
+- She was confident in her idea.
+to convince
+- He convinced me.
+- The argument didn't convince me.
+massiv	massive
+divers
+- Es gab diverse Probleme.
+- Wir haben diverse Angebote geprüft.	several, various
+- There were various problems.
+- We reviewed several offers.
+This use is a bit formal or old-fashioned and is mostly replaced by „verschieden(e)" or „mehrere" in everyday speech.
+abhängig von + Dativ	dependent on
+unabhängig von + Dativ	independent from

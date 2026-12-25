@@ -1,0 +1,124 @@
+der Laptop	laptop
+sortieren	sort
+der Monitor	monitor
+überprüfen	check
+die Testatur	keyboard
+verschieben	to move
+der Rechner	computer
+die Maus	mouse
+der Drucker	printer
+der Köpfhörer	headphones
+die Festplatte	hard drive
+der Arbeitsspeicher	RAM
+das Netzwerk	network
+die Datei	file
+der Ordner	folder
+der Doppelclick	double-click
+die Tabelle	table
+die Spalte	column
+die Zeile	line
+die Zelle	cell
+das Gerät	device
+der Benutzer	user
+der Anwender	user
+das Passwort	password
+das Kennwort	password
+die Webseite	website
+die Treiber	driver
+die Abfrage	query
+die Toolleiste	toolbar
+weiter	forward
+zurück	back
+klicken auf	to click on
+abbrechen	to cancel
+aktualisieren	to refresh
+ändern	change
+annehmen	accept
+anschließen	connect
+anzeigen	display
+ausblenden	to hide
+auswählen	to choose
+durchsuchen	browse
+einfügen	paste
+eingeben	to enter (data into computer/phone)
+entfernen	to remove
+löschen	to delete
+erstellen	to create
+formatieren	Format
+herunterladen	to download
+hinzufügen	add
+kopieren	copy
+laufen lassen	to let run
+öffen	open
+schließen	close
+die Tastaturbelegung	Keyboard layout
+die Tastatur	keyboard
+die Taste, die Tasten	Key, Button
+Tabulatortaste	Tab (Tabulator)
+Leertaste	Space
+Eingabetaste, Entertaste	Return, Enter
+der Wagenrücklauf	Carriage return (CR)
+Steuerungstaste (strg)	Control
+Umschalttaste, Shift-Taste	Shift
+Feststelltaste	Caps lock
+Num-Taste	Num lock
+Alt-Taste	Alt (alternative)
+Alt Gr (Alternate Graphic)	Alt Gr (Alternate Graphic)
+Windowstaste	Windows key
+Fn-Taste	Fn key (Function)
+Rücktaste, Backspace-Taste	Back space
+Entfernen-Taste (entf)	Delete (Del)
+Einfügen-Taste (einfg)	Insert
+Menü-Taste	Menu key
+Escape-Taste (esc)	Escape key
+der Zirkumflex (^)	circumflex
+das Zeichen, die Zeichen	sign, symbol
+Radzeichen	Degree sign
+Ausrufezeichen (!)	Exclamation mark
+Anführungszeichen (")	Quotation mark
+Paragraphenzeichen (§)	Paragraph mark
+Dollarzeichen ($)	Dollar sign
+Prozentzeichen (%)	Percent sign
+Und-Zeichen, kaufmännisches und-Zeichen (&)	Ampersand
+der Schrägstrich (/)	slash
+die Klammer, die Klammern	Bracket, Brackets
+Runde Klammern ()	Parentheses
+Eckige Klammern ([ ])	square brackets
+Geschweifte/geschwungene Klammern {}	curly braces
+die Akkolade, die Akkoladen {}	Accolade
+Winkelklammern (<>)	Angle brackets
+Gleichheitszeichen (=)	Equal sign
+Fragezeichen (?)	Question mark
+Der Backslash (\)	Backslash
+Der Gravis (`)	grave accent (accent grave)
+Der Akut (´)	acute accent (accent aigu)
+,At-Zeichen, Adresszeichen (@)	Address sign
+Eurozeichen (€)	Euro sign
+Pluszeichen (+)	Plus sign
+das Sternchen (*)	Asterisk, Little star
+Die Tilde (~)	Tilde
+der Apostroph (')	Apostrophe
+das Doppelkreuz, das Rautezeichen	Double cross, Pound sign
+Vergleichszeichen	Comparison sign
+Größer-als-Zeichen (>)	Greater than sign
+Kleiner-als-Zeichen (<)	Less than sign (<)
+der senkrechter Strich (|)	Vertical bar
+Mikro-Zeichen (µ)	Micro sign
+das Semikolon, die Semikolons (;)	Semicolon
+das Komma, die Kommas (,)	Comma
+der Doppelpunkt, die Doppelpunkte, das Kolon (:)	Colon
+der Unterstrich (_)	Underscore
+die Bindestrich, der Trennstrich (-)	Hyphen
+Minuszeichen (-)	Minus sign
+aufladen	to charge
+das Ladegerät	battery charger
+der Netzteil	power supply
+einstecken	to plug in
+ausstecken	to unplug
+telefonieren	to phone
+anrufen	to call (on the phone)
+die Nachricht	message
+Ich melde mich später bei dir	I will get back to you later.
+das Guthaben	credit (رصيد)
+die Aufladung	Charging
+der Kundendienst	customer service

@@ -1,0 +1,30 @@
+die Übung, die Übungen	exercise, exercises
+der Satz, die Sätze	set, sentence
+die Wiederholung, die Wiederholungen	repetition, repetitions
+das Gerät, die Geräte	device, devices
+die Einstellung, die Einstellungen	setting, settings
+rudern, rudert, ruderte, ist gerudert	to row
+die Kurzhantel, die Kurzhanteln	dumbbell, dumbells
+die Langhantel, die Langhanteln	barbell, barbells
+der Seilzug	Cable pull
+die Stange	bar
+das Laufband, die Laufbänder	treadmill, treadmills
+die Maschine, die Maschinen	machine, machines
+die Bank, die Banken	bench, bank
+das Gewicht, die Gewichte	weight, weights
+die Scheibe, die Scheiben	disc, slice
+die Kniebeuge	squat
+die Beinpresse	leg press
+das Kreuzheben	Deadlift
+der Ausfallschritt, die Ausfallschritte	Lunge, Lunges
+das Bankdrücken	bench press
+die Schulterpresse	Shoulder press
+flach	flat
+schräg	incline
+negativ	decline
+das Langhantelrudern	barbell row
+Rudern am Kabelzug	cable rows
+Seitheben	lateral raises
+der Klimmzug	Pull up
+Latzug	lat pulldowns
+der Seil	rope

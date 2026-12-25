@@ -1,0 +1,67 @@
+name: wordblitz
+description: Vocabulary flashcard app with spaced repetition, notifications and home screen widget.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Database
+  drift: ^2.18.0
+  sqlite3_flutter_libs: ^0.5.0
+  path_provider: ^2.1.0
+  path: ^1.9.0
+
+  # File picking & sharing
+  file_picker: ^8.0.0
+  share_plus: ^9.0.0
+
+  # Notifications
+  flutter_local_notifications: ^17.0.0
+
+  # Background tasks
+  workmanager: ^0.9.0
+
+  # Home screen widget
+  home_widget: ^0.9.0
+
+  # Text-to-speech
+  flutter_tts: ^4.0.0
+
+
+  # CSV parsing
+  csv: ^6.0.0
+
+  # PDF text extraction
+  syncfusion_flutter_pdf: ^26.1.0
+
+  # Permissions
+  permission_handler: ^11.0.0
+
+  # Preferences
+  shared_preferences: ^2.2.0
+
+  # State management
+  provider: ^6.1.0
+
+  # UI
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  drift_dev: ^2.18.0
+  build_runner: ^2.4.0
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/vocab/

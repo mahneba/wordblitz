@@ -1,0 +1,141 @@
+das Geschirr	dishes
+der Teller	plate
+das Besteck	cutlery (couverts)
+die Gabel	fork
+das Messer	knife
+der Löffel	spoon
+die Schüssel	bowl
+die Tasse	cup
+das Glas	glass
+die Pfanne	pan (مقلى)
+der Topf	pot (طنجرة)
+die Flasche	bottle
+der Schöpflöffel	ladle (مغرفة كبيرة)
+die Reibe	grater (مبشرة)
+der Becher	cup
+der Messbecher	measuring cup
+der Eierbecher	egg cup
+die Kanne	watering can (إبريق)
+die Untertasse	saucer
+das Sieb	sieve (مصفاة)
+der Pfannenwender	spatula
+die Brotkorb	breadbasket
+der Flaschenöffner	bottle opener
+der Pfefferstreuer	pepper shaker (poivrière)
+der Salzstreuer	salt shaker
+der Korkenzieher	corkscrew (tire-bouchon)
+die Dose	can (canette)
+der Auflauf	casserole
+der Kühlschrank	refrigerator
+das Gefrierfach	freezer
+der Ofen	oven (four)
+der Herd	cooker (الموقد)
+die Geschirrspülmaschine	dishwasher
+das Kochfeld	hob (Plaque)
+die Dunstabzugshaube	extractor hood (hotte )
+die Mikrowelle	microwave
+die Kaffeemaschine	coffee machine
+der Wasserkocher	water cooker
+der Mixer	blender
+der Toaster	toaster (Grille-Pain)
+die Fritteuse	deep fryer
+der Entsafter	juicer
+der Eimer	bucket (دلو)
+die Badewanne	bathtub
+der Wasserhahn	water tap (حنفيَة الماء)
+das Wasserbecken	water basin
+die Dusche	shower
+der Spiegel	mirror
+der Duschkopf	shower head
+der Wäschekorb	clothes basket
+das Handtusch	towel (serviette)
+der Handtuchhalter	towel rail (sèche-serviettes)
+die Handtuchheizung	towel heater
+das Klo	toilet
+der Klodeckel	toilet lid
+der Spülkasten	toilet tank
+die Toilettenspülung	toilet flush (chasse d'eau)
+das Toilettenpapier	Toilet paper
+der Toilettenpapierhalter	toilet paper holder
+die Seife	soap (savon)
+die Haarwäsche	shampoo
+die Zahnbürste	toothbrush
+die Zahnpasta	toothpaste
+der Haartrockner	hair dryer
+das Bett	Bed
+der Kleiderschrank	wardrobe
+die Bettdecke	bed cover
+das Kissen	Pillow (coussin)
+die Matratze	mattress (matelas)
+der Bettkasten	bed box
+der Nachtisch	night table
+das Bettlaken	bed sheet (mlah7ef)
+die Leselampe	reading lamp
+der Wecker	alarm clock
+das Einzelbett	single bed
+das Doppelbett	double bed
+das Doppelstockbett	bunk bed
+der Teppich	carpet
+das Parkett	parquet
+die Kommode	dresser (rofouf)
+das Bild	picture
+der Vorhang	curtain (rideau)
+die Lampe	lamp
+die Vase	vase
+der Stuhl, die Stühle	chair, chairs
+der Tisch, die Tische	table, tables
+die Tür, die Türen	door, doors
+das Fenster, die Fenster	window, windows
+der Hocker	stool (tabouret)
+das Sofa	sofa
+der Sofatisch	sofa table
+der Sessel	armchair (fauteuil)
+das Regal	shelf (étagère)
+die Waschmaschine	washing machine
+der Trockner	clothes dryer
+die Klimaanlage	air conditioner
+der Fernseher	TV
+die Fernbedienung	remote control
+der Staubsauger	vacuum cleaner
+die Heizung	heater
+das Haus, die Häuser	house, houses
+das Einfamilienhaus	single family house
+das Reihenhaus	terraced house, row house
+das Hochhaus	high-rise building
+die Villa	villa
+die Wohnung	apartment
+das Zimmer	room
+das Schlafzimmer	bedroom
+das Wohnzimmer	living room
+das Badezimmer	bathroom
+das Kinderzimmer	children's room
+das Esszimmer	dining room
+die Küche	kitchen
+die Toilette	toilet
+die Garage	garage
+der Keller	basement
+der Flur	corridor (couloir)
+die Terrasse	terrace
+der Balkon	balcony
+der Garten	garden
+das Dach	roof
+die Treppe	stairs
+der Aufzug	elevator
+die Wand	wall
+die Mauer	wall
+das Untergeschoss	basement
+das Erdegeschoss	ground floor
+der Stock	floor (étage)
+der Boden	ground (sol)
+die Decke	roof (سقف)
+die Ecke	corner (coin)
+der Zaun	fence (سور)
+der Pool	pool
+der Eingang	entrance
+der Ausgang	exit
+der Schornstein	chimney (cheminée)
+die Hausnummer	house number
+der Postkasten	mail box
+die Klingel	bell (Klingel)
+der Türklopfer	door knocker
+der Hausschlüssel	house key

@@ -1,0 +1,480 @@
+die Vielfalt, die Vielfältigkeit, -en	variety, diversity
+einigen, einigt, einigte, hat geeinigt	to unite
+fordern, fordert, forderte, hat gefordert	to demand
+der Frieden	peace
+der Friedhof, die Friedhöfe	cemetery, cemeteries
+die Währung, -en	currency
+die Kunst	art
+die Wirtschaft, -en	economy
+zusammenhalten, hält zusammen, hielt zusammen, hat zusammengehalten	stick together
+unterstützen, unterstützt, unterstützte, hat unterstützt	to support
+die Gegenseitigkeit	reciprocity, mutuality
+die Unterstützung	support, assistance
+auswandern, wandert aus, wanderte aus, ist ausgewandert	to emigrate
+die Auswanderung, -en	emigration
+der Beitritt	joining; accession
+beitreten	to join, become a member of
+austauschen	to exchange
+bilden, bildet, bildete, hat gebildet	to form, educate
+die Bildung	education
+wählen, wählt, wählte, hat gewählt	to choose, to elect
+die Wahl, -en	choice, election
+der Gewinn, die Gewinne	profit, gain
+die Amtssprache	official language
+das Recht	right, law
+der Mitglied, die Mitglieder	member, members
+das Stipendium	scholarship
+verwalten, verwaltet, verwaltete, hat verwaltet	to manage
+sich begeistern	to be enthusiastic
+die Grenze	border
+der Arbeitgeber	employer
+der Arbeitnehmer	employee
+stattfinden	to take place
+betreffen	to concern, to affect
+einige	some
+die Hütte, die Hütten	hut (كوخ)
+der Dreck, der Schmutz	dirt
+anstecken, infizieren	to infect
+die Ausgangssperre	curfew (couvre-feu)
+ausbreiten	to spread
+anfassen	touch
+schützen	to protect
+leisten	to afford
+befürchten	to be afraid, fear
+getreten	stepped
+Heimweh, das	homesickness
+wagen	to dare
+überraschen	to surprise
+als Zusammenfassung	as a summary
+sich wohl fühlen	to feel well
+Fußabdruck, der	footprint
+Fingerabdruck, der	fingerprint
+bereuen	to regret
+Spur, die	trace
+Fernweh, das	wanderlust
+umgeben	to surround
+Umgebung, die	surrounding
+Sehnsucht	longing, desire
+Nostalgie, die	Nostalgia
+verpflichten	to oblige
+Übersicht, die	Survey
+beantragen	to apply for, to request
+Ausrüstung, Ausstattung	equipment
+Betriebssystem, das	operating system
+die Zugehörigkeit	belonging
+die Enge	narrowness
+die Fremdheit	strangeness
+die Vertrautheit	familiarity
+die Rückkehr	return
+auslösen	trigger
+die Fremde	foreigner
+vorkommen	to occur
+weggehen	to go away
+ziehen	to pull, move
+sheitern	to fail
+winken	wave
+übernehmen	to take over
+führen	Lead
+nächtelang	night long
+festlegen	to determine
+versöhnen	to reconcile
+die Anonymität	anonymity
+irgendjemand	someone
+plaudern	to chat
+der Rückhalt	support
+der Winkel	angle
+das Netz	network
+drin	in it, inside
+überwiegen	to be predominant
+empfinden	to feel
+vorstellen	to introduce, imagine
+die Vorstellung	introduction; image, idea
+fortsetzen	to continue
+der Austauch	Exchange
+der Jura	law
+der Jurist	lawyer
+die Herausforderung	challenge
+der Erfolg	success
+der Dolmetscher	interpreter, translator
+das Gefühl	feeling
+die Offenheit	openness
+Spontaneität, die	spontaneity
+Fach, Fächer, das	school subject
+Fachmann, Fachleute, der	expert
+existieren	to exist
+Existenz, die	existence
+Tatsache ist, dass	the fact is that
+Tatsache, die	in fact
+Agentur, die	agency
+Grund, Gründe, der	reason
+Heirat, die	marriage
+gründen	to found, establish
+Ziel, das	goal
+Kenntnisse, die	knowledge
+ergänzen	to complete, fill in the blanks
+Vater (der)	father
+Mutter (die)	mother
+Bruder (der)	brother
+Schwester (die)	sister
+Großvater (der)	grandfather
+Großmutter (die)	grandmother
+Sohn (der)	son
+Tochter (die)	daughter
+Kind (das)	child
+Onkel (der)	uncle
+Tante (die)	aunt
+Neffe (der)	nephew
+Nichte (die)	niece
+Cousin (der)	cousin
+Cousine (die)	female cousin
+Eltern (die)	parents
+Großeltern (die)	grandparents
+Urgroßeltern (die)	great grandparents
+Schwiegervater (der)	father-in-law
+Schwiegermutter (die)	mother-in-law
+Enkel (der)	grandson
+Enkelin (die)	granddaughter
+Enkelkind (das)	grandchild
+Geschwister (die)	siblings (brothers and sisters)
+Schwager (der)	brother-in-law
+Schwagerin (die)	sister-in-law
+Stiefmutter (die)	stepmother
+Stiefvater (der)	stepfather
+Vetter (der)	cousin (male)
+Partner (der)	partner (male)
+Partnerin (die)	partner (female)
+Einzelkind (das)	only child
+Zwilling (der)	twin
+die Meinungsfreiheit	Freedom of expression (حرية التعبير)
+der Waffenbesitz	Gun possession/ownership (حيازة السلاح)
+das Faustrecht
+in dem jemand sein Recht selbst in die Hand nimmt und - gegebenenfalls gewaltsam - durchsetzt	Right to Fist
+die Selbstjustiz	vigilante justice (العدالة الأهلية)
+das Gefängnis	prison, jail
+der Wähler, die Wähler	voter
+die Stimmabgabe	voting
+wahlberechtigt
+berechtig = authorized, legitimate	eligible to vote
+zwingen, zwingt, zwang, hat gezwungen	force
+annehmen, nimmt an, nahm an, hat angenommen
+Geld annehmen = Accept money	to accept, to assume
+die Verfassung	Constitution (دستور)
+das Grundgesetz, die Grundgesetze	constitution, basic law (دستور)
+das Gesetz, die Gesetze	law (قانون)
+das Bundesgesetz	federal law (القانون الاتحادي)
+das Volksgesetz	People's Law (قانون الشعب)
+das Recht, die Rechte	right, law (حق , قانون)
+das Grundrecht	fundamental right (حق أساسي)
+Glaubens- und Gewissensfreiheit	Freedom of belief and conscience. (حرية العقيدة والضمير)
+die Unterhaltung	entertainment, conversation (ترفيه)
+die Würde des Menschen ist unantastbar
+die Würde = the dignity
+unantastbar = untouchable	The dignity of the human being is untouchable. (كرامة الإنسان مصونة.)
+Alle sind vor dem Gesetz gleich.	All are equal before the law (الجميع سواسية أمام القانون)
+das Asyl	Asylum (اللجوء)
+der Schutz der Familie	Family protection
+vereinbar (mit )	compatible (متوافق)
+die Prügelstrafe	corporal punishment (العقوبة الجسدية)
+die Folter, die Foltern	torture (التعذيب)
+die Todesstrafe	death penalty (عقوبة الإعدام)
+die Geldstrafe, die Geldstrafen	fine (amende) (الغرامة)
+ser Verfassungsvertrag	Constitutional Treaty (معاهدة دستورية)
+die Pressefreiheit	press freedom (حرية الصحافة)
+der Bundestag	German Parliament (البرلمان)
+abschaffen (schafft ab, schaffte ab, hat abgeschafft)	abolish (تلغي)
+die Abgeordnete (die Abgeordneten)	deputies (النواب)
+der Bundesrat	federal council of Germany (المجلس الاتحادي) (Conseil fédéral)
+die regierenden Parteien.	the ruling parties (الأحزاب الحاكمة)
+die Fraktion, -en	fraction (جزء)
+die Hürde	hurdle, obstacle (عقبة, حاجز)
+widersprechen
+Ich mag es nicht, wenn man mir widerspricht. = I do not like being contradicted.
+Widerspruch = Contradiction, Opposition	to contradict (تعارض)
+die Tatsache	fact, circumstance (حقيقة, واقعة)
+äußern	to express
+das Flugblatt, die Flugblätter
+auf Flugblättern falsche Tatsachen behaupten darf.	flyer (منشور)
+may claim false facts on leaflets.
+قد يدعي حقائق كاذبة على المنشورات.
+behaupten
+die Behauptung	to claim (طالب, شكوى)
+freie Berufswahl	free choice of profession (حرية اختيار العمل)
+der Militärdienst	military service (الخدمة العسكرية)
+die Verbreitung	distribution (توزيع, النشر )
+die Bundesregierung	federal government (الحكومة الفيدرالية)
+die Meinungsäußerung	expression of opinion (إبداء الرأي)
+die Kritik	criticism (انتقاد)
+der Einwohner	inhabitant (سُكَّان)
+die Petition	petition (العريضة)
+die Versammlungsfreiheit	freedom of assembly (حرية التجمع)
+die Ungleichbehandlung	unequal treatment (المعاملة غير المتكافئة)
+die Unantastbarkeit	sanctity (حرمة)
+das Recht auf Leben	right to life
+die Freizügigkeit	freedom of movement (حرية الحركة)
+aussuchen	to choose, select (اختار)
+die Öffentlichkeit	The public (Öffentlichkeit)
+bekleiden	to clothe (لبس)
+bewegen	to move
+errichten	to establish (أقام, أسس)
+rechtsstaatlich orientiert	oriented to the rule of law (ذات توجه دستوري)
+gesetzestreu	law-abiding (الالتزام بالقانون)
+die Staatsform
+die Monarchie = monarchy = الملكية
+das Fürstentum = Principality = الإمارة
+die Diktatur = Dictatorship = دكتاتورية	form of government (شكل الحكم)
+ehrenamtlich für ein Bundesland tätig	volunteering for a state.
+die Behörde	authority (السلطة)
+die Erwerbstätigen	labor force (الموظفون, القوى العاملة)
+das Militär	military (الجيش)
+die Wirtschaft	economy (الاقتصاد)
+die Verwaltung	administration, management (الادارة)
+der Merkmal	feature (صفة مميزة)
+die Einheit	unity
+das Ministerium	Ministry (الوزارة)
+die Rechtsprechung	Case law (الاختصاص القضائي)
+die Gewalt	force, violence
+die Religionsgemeinschaft	Religious community
+voneinander	from each other (من بعضهما البعض)
+die Spendengeldern	donations (التبرعات)
+die Vereinsbeiträgen	Association contributions (مساهمات الجمعية)
+der Beitrag	contribution (مساهمة), Post
+die Haftpflichtversicherung	liability insurance
+Assurance responsabilité civile
+تأمين المسؤولية
+die Gebäudeversicherung
+die Autoversicherung	the building insurance (تأمين المبنى)
+Car insurance (تأمين السيارة)
+die Währung	currency (عملة)
+Außenminister	foreign minister (وزير الخارجية)
+die Armee, die Armeen	army (جيش)
+vertreten	to represent (ممثلة)
+der Bürger	citizen (المواطن)
+die Bestechung	bribery, corruption (الرشوة)
+begrenzen	to limit, restrict
+verhindern	to prevent (يمنع)
+anregen	to encourage, stimulate (يحفز)
+der Wettbewerb	competition (منافسة)
+beschließen	to decide
+das Parlement	Parliament (البرلمان)
+das Gericht, die Gerichte	court (المحكمة)
+der Wahlkampf	election campaign (الحملة الانتخابية)
+der Staatsoberhaupt	head of state (رئيس الدولة)
+die Abgeordnete des EU-Parlaments	Member of the EU Parliament
+عضو البرلمان الأوروبي
+die Landtagsabgeordnete	Member of the State Parliament
+عضو برلمان الولاية
+die Bundestagsabgeordnete	Member of the Bundestag
+عضو البوندستاغ
+versorgen	to supply, provide
+fördern	to promote
+يشجع \ يعزز \ ينمى \ يطور
+das verfassungsorgan (en)	constitutional body (هيئة دستورية)
+die Schulpolitik	School Policy
+die freie Zentralwirtschaft.	free central economy
+الاقتصاد المركزي الحر
+die gelenkte Zentralwirtschaft.	controlled central economy
+الاقتصاد المركزي الخاضع للرقابة.
+die Planwirtschaft	planned economy
+خطة اقتصادية
+verhaften	to arrest
+إلقاء القبض على
+das Verbrechen
+jemand ein Verbrechen begeht und deshalb verhaftet wird = someone commits a crime and is arrested because of it
+شخص يرتكب جريمة ويتم القبض عليه لارتكابها.	crime
+جريمة
+begehen	to commit
+يقترف
+die Volkssouveränität	popular sovereignty
+سيادة شعبية
+die Staatsgewalt	state authority
+سلطة الدولة
+der Rechtsstaat	constitutional state, rule of law
+دولة دستورية
+einhalten	to keep to
+الالتزام
+Legislative
+Judikative
+Exekutive	Legislative = السلطة التشريعية
+Judiciary = السلطة القضائية
+Executive = السلطة تنفيذية
+Bundestagssitz	Bundestag seat, Federal Parliament
+مقعد البوندستاغ
+das Bundesverfassungsgericht	Federal Constitutional Court
+المحكمة الدستورية الفيدرالية
+das Bundesratsgebäude	Federal Council Building
+مبنى المجلس الاتحادي
+das Bundeskanzleramt	Chancellor's Office
+المستشارية الفيدرالية
+das Pfarramt	Parish office
+مكتب الرعية
+das Finanzamt	tax office
+مكتب الضرائب
+das Auswärtiges Amt
+auswärtig = from out of town	Foreign Office
+الخارجية
+das Bündnis	alliance (تحالف)
+der Interessenverband	interest group (مجموعة المصالح)
+ausgehen von	to originate from, to go out of
+die Besatzungszone	occupation zone (منطقة الاحتلال)
+der Kanton, e	canton (Swiss state)
+entwerfen
+Gesetze zu entwerfen = Draft laws = صياغة القوانين.	to design
+Verteidigungspolitik
+Außenpolitik	Defense Policy (سياسة الدفاع)
+Foreign Policy (السياسة الخارجية)
+der Stadtrat, Stadträte
+der Landrat, Landräte
+das Bezirksamt, Bezirksämter	City Councils (مجلس المدينة)
+District Administrators ()
+District Offices (مسؤولي المقاطعة)
+die Regierungsgeschäfte	Government affairs (الأعمال الحكومية)
+das Gästehaus
+der Staatsgast, die Staatsgäste	Guest house (دار الضيافة)
+State guests (ضيوف الدولة)
+die Bundesversammlung
+der Volkskammer
+der Bundesgerichtshof	Federal Assembly (التجمع الاتحادي)
+People's Chamber (غرفة الشعب)
+Federal Court of Justice (محكمة العدل الاتحادية)
+das Oberlandesgericht
+das Amtsgericht
+das Verwaltungsgericht	Higher Regional Court (المحكمة الإقليمية العليا)
+Local court (محكمة المقاطعة)
+Administrative Court (المحكمة الإدارية)
+regieren	to govern
+überwachen
+überwacht die Einhaltung der Gesetze. = monitors compliance with the law. = تراقب الامتثال للقانون.	monitor, supervise (راقب)
+die Einhaltung	compliance (مراعاة)
+die Vereinigung	association, unification, union (اتحاد)
+Ältestenrat	Council of Elders (مجلس الحكماء)
+der Verband, die Verbände	Association (Association)
+wirken	to work, take effect
+die Gesetzgebung	legislation (تشريع)
+Auswirkung	impact (تأثير)
+dadurch	through it
+einziehen	to move in
+der Sitz, die Sitze	seat
+die Schweigepflicht	Confidentiality (سرية)
+besitzen	to own, possess
+anstellen	to hire, employ
+Schichtarbeiter	shift worker (عمال المناوبة)
+anwerben	to recruit
+der Buchhalter	accountant (محاسب)
+ehren	honor
+erbringen (erbringt, erbrachte, hat erbracht)	provide
+Vaterländischen Verdienstorden	Order of Patriotic Merit (وسام الاستحقاق الوطني)
+Ehrentitel „Held der Deutschen Demokratischen Republik"	Honorary title "Hero of the German Democratic Republic (لقب فخري "بطل جمهورية ألمانيا الديمقراطية")
+die Verteidigungsgemeinschaft	defense community
+Die Arbeitslosenversicherung
+Die Pflegeversicherung
+Die gesetzliche Rentenversicherung	unemployment insurance (تأمين البطالة)
+The nursing care insurance (تأمين الرعاية)
+The statutory pension insurance (تأمين المعاش القانوني)
+das Ministerium für Volksbildung.	the Ministry of National Education.
+وزارة التربية الشعبية.
+die Weiterung	extension
+die Gemeinschaft	community
+gesetzgebenden Gewalt.
+vollziehenden Gewalt.
+rechtsprechenden Gewalt.
+planenden Gewalt	legislative authority = السلطة التشريعية.
+executive authority = السلطة التنفيذية.
+judicial authority = السلطة القضائية.
+planning authority = سلطة التخطيط
+zwingen
+abgeben
+beibehalten	force
+Submit
+maintain
+die Macht	power
+Lohnsteuer	income tax (ضريبة الدخل)
+verstoßen gegen	to break the law, violate (ينتهك)
+berufsbezogen
+geschlechtsabhängig	job-related
+gender-dependent (حسب الجنس)
+der Brauch	custom, tradition (العادة)
+verstecken
+Bunte Eier verstecken = Hide colorful eggs	hide
+die Straftat	criminal offence (جريمة)
+begehen, begeht, beging, hat begangen	to commit
+abgeschleppt
+sein Auto falsch geparkt hat und es abgeschleppt wird = parked his car incorrectly and it is being towed = سيارته متوقفة بشكل غير صحيح ويتم سحبها	towed away (سحبها بعيدا)
+zu einer anderen Religion übertritt	converts to another religion
+eine andere Meinung als die der Regierung vertritt	holds a different opinion from that of the government
+erschweren	to complicate, make difficult
+Scheidung	divorce
+die Kapitulation	capitulation, surrender (استسلام)
+Rückzug	retreat (تراجع)
+besetzen	to occupy
+abschaffen	to abolish (تلغي)
+der Allierte (adj noun)	Allied
+unterwerfen
+Er hat sich den ehemaligen Alliierten unterworfen. = He has submitted to the former Allies.	to submit
+das Gebet
+das Grab = grave = tomb = قبر
+Er sprach ein Gebet am Grab des Unbekannten Soldaten. = He said a prayer at the Tomb of the Unknown Soldier.	prayer (دعاء)
+die Demut	humility, humbleness
+die Freizügigkeit
+die Versammlungsfreiheit
+die Meinungsfreiheit	freedom of movement
+freedom of assembly
+freedom of expression
+betreuen
+betreut Jugendliche vor Gericht. = Mentors juveniles in court. = يعتني بالشباب في المحكمة.	to care for
+vetreten
+vertritt Bürger und Bürgerinnen vor einem Gericht. = represents citizens before a court of law. = يمثل المواطنين أمام المحكمة.	to represent
+wegwerfen, wirft weg, warf weg, hat weggeworfen	to throw away
+Entfaltung
+Das Recht zur freien Entfaltung der Persönlichkeit = The right to free development of personality	development
+die Nebenkostenabrechnung.	Service charge settlement.
+تسوية رسوم الخدمة.
+Staatsangehörigkeit
+die Staatsangehörige	nationality, citizenship
+national, citizens (المواطنين)
+drohen
+Ich drohe der Person = I threaten the person.	to threaten
+Ich muss mir diese Behandlung gefallen lassen.	I have to put up with this treatment.
+Je dois supporter ce traitement.
+لا بد لي من تحمل هذا العلاج.
+die Vorsitzende	chairperson (الرئيس)
+die Verwandte; die Verwandten	family relatives (الأقارب)
+arbeitsunfähig	unable to work
+die Räterepublik	Soviet Republic
+die Anwesenheitskontrolle	attendance check, presence control
+erziehender Vater	educating father
+Zu den blockfreien Staaten	To the non-aligned states
+إلى دول عدم الانحياز
+Zu den Westmächten
+Nächste Frage	To the western powers
+للقوى الغربية
+verurteilen	to condemn (أدان)
+Straftäter	offender, criminal (الجاني)
+Antrag stellen	Make a request
+abhören	wiretap, to listen in (تصنت على المحادثات)
+die Verabschiedung	adoption (تبني)
+die Fahne, die Flagge	flag (العلم)
+Angeklagter	defendant, accused (المدعى عليه)
+die Schuld, die Schulden	debt, fault, guilt (خطأ)
+die Urkunde, die Urkunden
+stellt Urkunden aus. = issues certificates. = يصدر الشهادات.	certificate
+verfahren	process
+die Verbraucherzentrale
+beim Ordnungsamt der Gemeinde	consumer advice center
+at the municipal office of public order
+Welchen Minister/welche Ministerin hat Baden-Württemberg nicht?	Außenminister/ Außenministerin
+Welches ist ein Landkreis in Baden-Württemberg?
+der Landkreis = district	Neckar-Odenwald-Kreis
+Gehaltsvorstellung	salary expectations
+erlassen, erließ, erlassen
+Gesetze erlassen = enact laws = سن القوانين	to enact, to declare
+der Trauertag	Day of Mourning. (يوم الحداد.)
+das Brauch	custom (العادة)
+elterlich	parental
+Nur Personen mit einem festen Arbeitsplatz dürfen wählen.	Nur Personen mit einem festen Arbeitsplatz dürfen wählen.
+die Einwilligung	approval (موافقة)
+die Wehrmacht	military
+missraten, missriet, ist missraten	to fail, to go wrong
+scheitern	to fail
+überfordern, überforderte, überfordert	to overwhelm
+anfordern	to request
+verzeihen	to pardon, forgive

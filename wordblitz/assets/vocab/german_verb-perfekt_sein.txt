@@ -1,0 +1,39 @@
+gehen, geht, ging, ist gegangen	to go, went
+weggehen, geht weg, ging weg, ist weggegangen	to go away; to leave
+kommen, kommt, kam, ist gekommen	to come, came
+ankommen, kommt an, kam an, ist angekommen	to arrive
+mitkommen, kommt mit, kam mit, ist mitgekommen	to come along/with
+zurechtkommen, kommt zurecht, kam zurecht, ist zurechtgekommen	to cope, to manage, get by
+zurückkommen, kommt zurück, kam zurück, ist zurückgekommen	to come back, returned
+fahren, fährt, fuhr, ist gefahren	to drive, travel, went
+abfahren, fährt ab, fuhr ab, ist abgefahren	to depart, leave (by vehicle)
+fliegen, fliegt, flog, ist geflogen	to fly, flew
+abfliegen, fliegt ab, flog ab, ist abgeflogen	to take off (plane)
+laufen, läuft, lief, ist gelaufen	to run, walk, ran
+rennen, rennt, rannte, ist gerannt	to run, sprinted
+reiten, reitet, ritt, ist geritten	to ride (a horse), rode
+schwimmen, schwimmt, schwamm, ist geschwommen	to swim, swam
+steigen, steigt, stieg, ist gestiegen	to climb, rose
+aussteigen, steigt aus, stieg aus, ist ausgestiegen	to exit, to get out
+einsteigen, steigt ein, stieg ein, ist eingestiegen	to get in
+umsteigen, steigt um, stieg um, ist umgestiegen	to change (train/bus)
+fallen, fällt, fiel, ist gefallen	to fall, fell
+fliehen, flieht, floh, ist geflohen	to flee, fled
+reisen, reist, reiste, ist gereist	to travel, traveled
+spazieren gehen, geht spazieren, ging spazieren, ist spazieren gegangen	to go for a walk
+aufstehen, steht auf, stand auf, ist aufgestanden	to get up, stood up
+einschlafen, schläft ein, schlief ein, ist eingeschlafen	to fall asleep, fell asleep
+aufwachen, wacht auf, wachte auf, ist aufgewacht	to wake up, woke up
+sterben, stirbt, starb, ist gestorben	to die, died
+werden, wird, wurde, ist geworden	to become, became
+wachsen, wächst, wuchs, ist gewachsen	to grow, grew
+passieren, passiert, passierte, ist passiert	to happen, happened
+geschehen, geschieht, geschah, ist geschehen	to occur, occurred
+verschwinden, verschwindet, verschwand, ist verschwunden	to disappear, disappeared
+entstehen, entsteht, entstand, ist entstanden	to arise, developed
+bleiben, bleibt, blieb, ist geblieben	to stay, remained
+sein, ist, war, ist gewesen	to be, was
+wandern, wandert, wanderte, ist gewandert	to hike; to wander
+ausgehen, geht aus, ging aus, ist ausgegangen	to go out
+losfahren, fährt los, fuhr los, ist losgefahren	to depart
+umziehen, zieht um, zog um, ist umgezogen	to move house

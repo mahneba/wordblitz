@@ -1,0 +1,136 @@
+die Post	post office
+die Bank	bank
+das Rathaus	town hall
+das Amt	officeterm-60
+das Jugendzentrum	youth center
+das Kino	cinema
+der Theater	theater
+die Oper	opera house
+die Disko	disco
+das Festival	festival
+der Zirkus	circus
+das Museum	museum
+das Hotel	hotel
+das Restaurant	restaurant
+das Café	café
+die Bar	bar
+die Kneipe	pub (حانة)
+das Krakenhaus	hospital
+die Klinik	clinic
+die Apotheke	pharmacy
+die Schule	school
+die Uni; die Universität	university
+die Kita; die Kindertagesstätte	daycare center
+der Kindergarten	kindergarten
+die Bibliothek	library
+der Platz	place
+der Spielplatz	play area
+der Supermarkt	supermarket
+der Marketplatz	market place
+das Einkaufszentrum	shopping centre
+die Bäckerei	bakery
+die Metzgerei	butcher shop
+die Bücherei	book store
+die Wäscherei	laundry
+der Friseursalon	barber shop
+die Drogerie	drugstore
+das Geschäft	shop, business
+der Laden	store
+der Blumenladen	flower shop
+das Stadion	stadium
+das Swimmbad	swimming pool
+die Feuerwehr	fire brigade
+die Polizeistation	police station
+die Moschee	mosque
+die Kirche	church
+die Synagoge	synagogue (كنيس يهودي)
+die Baustelle	construction site
+das Gebaude; die Gebäude	building; buildings
+der Wolkenkratzer; das Hochhaus	skyscraper (ناطحة سحاب)
+die Brücke	bridge
+der Tunnel	tunnel
+das Schloss; die Schlösser	castle; palace
+die Burg	castle
+das Denkmal; das Monument	monument
+der Brunnen; die Fontäne	fountain (نافورة)
+der Zoo; der Tiergarten; der Tierpark	zoo
+der Park	park
+der Parkplatz	car park
+der Bahnhof	train station
+der Hauptbahnhof	main train station
+die U-Bahn Station	underground station
+die Haltstelle	bus stop
+die Tankstelle	petrol station
+der Flughafen	airport
+der Hafen	port
+die Autobahn	highway
+die Eisenbahn	railway
+die Straße	street
+die Kreuzung	intersection
+der Kreisverkehr	traffic circle
+die Ampel	traffic light
+der Stau	traffic jam
+der Fahrradweg; der Radweg	bicycle path
+die Gegend	area; region
+der Kellner	waiter (serveur)
+der Ober	waiter (supérieur serveur)
+die Speisekarte	menu
+die Speise	food
+die Hauptspeise	main dish
+das Dessert	dessert
+die Vorspeise	entree
+das Gericht, die Gerichte	dish
+das Getränk, die Getränke	beverage, drink (boisson)
+der Nachtisch	dessert
+die Bestellung	order, reservation
+die Rechnung	bill
+das Trinkgeld	tip (pourboire)
+die Bedienung	service
+das Klassenzimmer	classroom
+die Tafel	board
+das Buch	book
+das Heft	notebook
+der Kuli; der Kugelschreiber	pen
+der Stift; die Stifte	pen
+der Bleistift	pencil
+der Radiergummi	eraser (gomme)
+der Bleistiftspitzer	pencil sharpener (مبراة)
+das Lineal	ruler (المسطرة)
+die Schere	scissors (المقص)
+der Notizblock	notepad
+der Taschenrechner	calculator
+der Schreibblock	writing pad
+der Schwamm	blackboard eraser, sponge
+der Zirkel	compass (البركار)
+der Ordner	folder
+der Marker	marker
+die Nadel	needle (إبرة)
+der Klebstoff	glue stick (colle)
+der Malkasten	paint box
+der Pinsel	paintbrush
+das Federmäppchen	pencil case (trousse)
+das Papier	paper
+das Wörterbuch	dictionary
+der Hefter	stapler (agrafeuse)
+der Schüler; die Schüler	student; pupil; students
+der Student; die Studenten	student; Students
+die Insel	island
+der Berg	mountain
+der Fluß	river
+der See	lake
+das Meer	sea
+der Ozean	ocean
+das Wasser	water
+der Brunnen	fountain
+der Strand	beach
+der Sand	sand
+der Wald	forest
+die Sonne	sun
+der Himmel	sky
+der Hügel	hill
+die Luft	air
+der Baum; die Bäume	tree, trees
+die Blume; die Blumen	flower , flowers
+die Pflanze; die Pflanzen	plant, plants
+das Tier; die Tiere	animal, animals
+die Landschaft	landscape (المناظر الطبيعيه)

@@ -1,0 +1,107 @@
+das Brot	bread
+der Reis	rice
+das Ei, die Eier	egg, eggs
+der Käse	cheese
+die Marmelade	jam (confiture)
+die Butter	butter
+der Zucker	sugar
+die Suppe	soup
+die Torte	cake
+das Wasser	water
+der Tee	tea
+der Kaffee	coffee
+die Milch	milk
+der Saft	juice
+das Eis	ice cream
+der Honig	honey
+der Kuchen	cake
+die Schokolade	chocolate
+der Joghurt	yogurt
+das Müsli	muesli
+die Salami	salami
+das Spiegelei	fried egg
+das Brötchen	bread roll
+das Croissant	croissant
+die Brezel	pretzel
+die Wurst	sausage
+die Pommes frites	french fries
+die Cola	cola
+die Limonade	lemonade
+die Spaghetti	spaghetti
+das Bonbon	candy
+die Süßigkeit, die Süßigkeiten	sweet, sweets
+die Nudeln	noodles
+die Pasta	pasta
+das Fleisch	meat
+der Schinken	pork
+die Aubergine	Aubergine
+die Kartoffeln	potatoes
+der Brokkoli	broccoli
+der Paprika	pepper
+die Gurke	cucumber
+die Tomate	tomato
+die Zwiebel	onion
+die Karotte	carrot
+die Zucchini	courgette (الكوسة)
+der Spargel	asparagus
+der Chili	Chili
+der Spinat	spinach
+der Knoblauch	garlic (الثوم)
+der Mais	corn
+die Champignons	mushroom
+die Petersilie	parsley (البقدونس)
+der Ingwer	ginger (الزنجبيل)
+die Erbsen	Peas (البازلاء)
+die Bohnen	beans (فاصوليا)
+der Kohl	cabbage (كرنب)
+der Kürbis	pumpkin (اليقطين)
+das Radieschen	radish (الفجل)
+die Kräuter	herbs (الأعشاب)
+die Olive	olive
+der Salat	lettuce (الخس)
+die Linsen	lentils
+der Apfel	apple
+die Orange	orange
+die Aprikose	apricot
+die Avocado	avocado
+die Birne	pear (إجاص)
+die Kiwi	kiwi
+die Limette	lime
+die Zitrone	lemon
+die Grapefuit	Grapefuit
+die Kirsche	cherry (الكرز)
+der Pfirsich	peach (الخوخ)
+die Pflaume	plum (العوينة)
+die Quitte	quince (السفرجل)
+die Traube	grape (العنب)
+die Rosine	raisin (die Rosine)
+die Weintraube	grape (العنب)
+die Melone	melon (البطيخ)
+die Wassermelone	watermelon (دلاّع)
+das Ananas	pineapple
+die Banane	banana
+der Granatapfel	pomegranate (الرمان)
+die Dattel	date (fruit تمر)
+die Erdbeere	strawberry (الفراولة)
+die Himbeere	raspberry (التوت)
+die Blaubeere	blueberry
+die Frucht, die Früchte	fruit, fruits
+die Nüsse	nuts
+die Mandel	almond
+die Erdnuss, die Erdnüsse	peanut, peanuts (كاكوية)
+die Kaschunuss	cashew (الكاجو)
+die Haselnuss	hazelnut (بندق)
+die Kokosnuss	coconut (جوز الهند)
+die Gewürze	spices
+das Salz	salt
+der Zimt	cinnamon (قرفة)
+der Pfeffer	pepper (فلفل)
+die Kurkuma	turmeric (الكركم)
+der Kümmel	caraway (كراوية)
+das Olivenöl	olive oil
+der Essig	vinegar (خل)
+das Kraut, die Kräuter	herb; herbs
+das Basilikum	basil (الريحان)
+der Thymian	thyme (زعتر)
+der Rosmarin	rosemary (إكليل)
+die Minze; die Minzen	mint (نعناع)

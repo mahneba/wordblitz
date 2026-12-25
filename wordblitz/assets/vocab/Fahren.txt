@@ -1,0 +1,382 @@
+die Ampel	traffic light
+rechts an der Ampel; links an der Ampel	right at the traffic light; left at the traffic light
+die Ausfahrt	exit
+anhalten; Ich halte bei Rot an	stop; I stop at red
+links rückwärts fahren; rechts rückwärts fahren	drive left backwards; drive right backwards
+links vorwärts fahren; rechts vorwärts fahren	left drive forward; right drive forward
+an der Haltelinie stehen; an der Haltelinie bleiben	stand at the stop line; stay at the stop line
+die rechte Spur; die linke Spur	right lane; left lane (Piste)
+langsamer fahren; schneller fahren	drive slower; drive faster
+Blinker weg; Blinker aus	Blinker away; Blinker off
+der Verkehr	traffic
+die Verkehrzeichen	traffic sign
+die Kreuzung	crossroads (Carrefour)
+der Tunnel	tunnel
+der Bürgersteig; der Gehweg	sidewalk (trottoir)
+die Brücke	bridge
+die Schiene	rail
+der Beschleunigungsstreifen; die Beschleunigungsspur	acceleration lane
+der Verzögerungsstreifen; die Verzögerungsspur	deceleration lane
+die Schrittgeschwindigkeit	walking speed
+der Verkehrsberuhigter Bereich	low traffic area
+der Sicherheitsabstand	safe distance
+die verbotene Einfahrt	prohibited entry
+Vorfahrt an der nächsten Kreuzung	Right of way at the next intersection
+das Andreaskreuz	St. Andrew's Cross
+der Bahnübergang	railroad crossing
+die Fahrtrichtung	direction of travel
+der Querverkehr	cross traffic
+die negative/positive Beschilderung	negativ/positiv signage
+der toter Winkel	blind spot; angle mort (نقطة عمياء)
+die Bodenmarkierung	Floor marking
+der Fußgängerüberweg; der Fußgängerübergang	pedestrian crossing, crosswalk
+der Zebrastreifen	zebra crossing
+die Verhinderung	prevention
+das Hindernis	obstacle
+die Bremsschwelle	Speed bump (Ralentisseur)
+die Steigung	slope; incline (pente)
+das Stau	traffic jam
+im Stau sitzen; im Stau stehen	to be stuck in a traffic jam
+auf der rechten Seite; auf der linken Seite	on the right side; on the left side
+die Geschwindigkeitsbegrenzung	speed limit
+der LKW; der Lastkraftwagen	truck
+der PKW; der Personenkraftwagen	car
+an der Kreuzung	crossroads
+die Verkehrsmittel	means of transportation
+einparken längs vorwärts	Parking lengthways forwards
+einparken quer vorwärts	Parking crossways forwards
+einparken längs rückwärts	Parking lengthways backwards
+einparken quer rückwärts	Parking crossways backwards
+Hinter dem Fahrzeug einparken	Park behind the vehicle
+Zwischen Fahrzeugen einparken	Park between the vehicles
+der Vorwegweiser	Guide
+ohne Bremse gleiche Geschwindigkeit wechseln	change at the same speed without a brake
+die Kurve, die Kurven	curve
+nach hinten; nach vorne	backwards; forwards
+nächste rechts abbiegen; nächste links abbiegen	next turn right; next turn left
+rechts/links an der Ampel	right/left at the traffic light
+Erste, zweite, dritte Straße rechts im Kreisverkehr	First, second, third street on the right in roundabout
+Erste, zweite, dritte Ausfahrt nehmen	Take the first, second, third exit
+immer geradeaus, wenn ich nichts sage	always straight ahead when I don't say anything
+Richtung Autobahn; Richtung Kraftfahrstraße	Direction of the Autobahn/Motorway
+anhalten;
+Ich halte bei Rot an	stop;
+I stop at red
+links/rechts rückwärts fahren	drive left/right backwards
+links/rechts vorwärts fahren	left/right drive forward
+einparken längs/quer vorwärts;
+einparken längs/quer rückwärts	Parking lengthways/crossways forwards;
+Parking lengthways/crossways backwards
+umkehren	turn back; turn around (Retourner)
+hinter dem Fahrzeug einparken	Park behind the vehicle
+zwischen Fahrzeugen einparken	Park between the vehicles
+bremsen	brake; slow down
+folge der Vorfahrtstraße	follow the priority road
+an der ersten Ausfahrt verlassen	leave at the first exit
+an der Haltelinie stehen/bleiben	stand/stay at the stop line
+die rechte/linke Spur	right/left lane (Piste)
+der Fahrstreifen wechseln	change lane (voie)
+die Handbremse lösen	Release the handbrake
+langsamer/schneller fahren	drive slower/faster
+Auto starten	start the car
+Blinker weg/aus	Blinker away/off
+der Motor einschalten; der Motor ausschalten	Switch on the motor; Switch off the motor
+der Motor aus	motor off
+Innenspiegel, Außenspiegel, Schulterblick	Inside mirror, outside mirror, look over the shoulder
+überholen; überholt; überholte; hat überholt	overtake (تجاوز)
+der Reifen kontrollieren	check the tire
+die Motorhaube öffnen	open the hood
+der Spiegel einstellen; die Spiegel einstellen	adjust mirror/mirrors
+das Rad kontrollieren; die Räder kontrollieren	check the wheel; check the wheels
+das Fenster öffnen; das Fenster schließen	open/close window
+die Kupplung/Bremse drücken/treten	Press the clutch/brake
+achten	pay attention
+halten	stop
+einsteigen; aussteigen	get in; get out
+die Geschwindigkeit überschreiten	exceed the speed limit
+das Auto abstellen	park the car
+Gas geben	accelerate
+sich anschnallen	buckle up/tighten (يصل الحزام)
+losfahren; Ich fahre bei Grün los	drive/move off
+Schalten in in den ersten/zweiten ... Gang	Shift into first/second ... gear
+wenden	turn around
+umdrehen	to turn around
+die Kupplung schleifen lassen	Grind the clutch
+den Schleifpunkt finden	Find the grinding point
+beschleunigen	accelerate
+überqueren	cross
+im Stau sitzen/stehen	to be stuck in a traffic jam
+auf der rechten/linken Seite	on the right/left side
+die Straße entlang	along the street
+gegenüber	across from; opposite
+zu Fuß	by foot
+Wie komme ich zum/zur ...	How do I get to...?
+Wie weit ist es bis zum/zur...	How far is it to the...
+zerstören; hat zerstört; zerstörte	destroy, ruin
+einordnen	put in order
+die Vorfahrt verzichten	renounce the right of way; give up the right of way
+behindern, behindert, behinderte, hat behindert	to hinder; impede (منع)
+die Sicht ist eingeschränkt	the view is restricted
+sich tasten	to feel one's way
+Die Situation lässt sich leicht lösen	The situation is easy to resolve
+rechts	right
+links	left
+geradeaus	straight ahead
+hinter	behind
+rechts vor links	priority to the right (right before left)
+nach hinten/vorne	backwards/forwards
+abbiegen; biegt ab; bog ab; ist abgebogen	turn
+nächste rechts/links abbiegen	next turn right / left
+Ampel (die)	traffic light
+Kreisverkehr (der)	roundabout (Rond point)
+Erste, zweite, dritte Straße rechts (Kreisverkehr)	First, second, third street on the right (roundabout)
+Ausfahrt (die)	exit
+Vorfahrt (die)	priority / right of way
+Vorfahrtsstraße (die)	priority road (طريق الأولوية)
+Richtung Autobahn/Kraftfahrstraße	Direction of the Autobahn / Motorway
+anhalten
+Ich halte bei Rot an	to stop
+Rückwärts fahren (links/rechts)	drive backwards (left/right)
+Vorwärts fahren (links/rechts)	drive forward (left/right)
+einparken längs/quer (vorwärts/rückwärts)	Parking lengthways / crossways (forwards / backwards)
+Fahrstreifen (der)	lane
+rechte/linke Spur (die)	right/left lane (Piste)
+Fahrstreifen wechseln	change lane (voie)
+Fußgängerzone (die)	pedestrian zone (Zone piétonne)
+Fußgänger (der)	pedestrian (piéton)
+Radfahrer (der)	cyclist
+Bus (der)	bus
+Haltestelle(die)	bus stop
+Schranke, Barriere (die)	barrier
+Handbremse lösen	Release the handbrake
+Blinker weg	
+Motor einschalten/ausschalten	Switch on / off the motor
+Motor aus	motor off
+Sichtlinie (die)	line of sight
+Vollbremsung, Gefahrenbremsung(die)	emergency braking (Freinage d'urgence)
+Schulterblick (der)	Look over the shoulder
+Schild (der)	sign (signe)
+Vorsicht (die)	caution (careful)
+Verkehr (der)	traffic
+Gegenverkehr (der)	oncoming/opposite traffic
+Autobahn (die)	highway
+Abstand; der Abstand	distance
+Einbahnstraße (die)	one-way street
+überholen, überholt, überholte, hat überholt	to overtake (تجاوز)
+Sackgasse (die)	dead end street (impasse, طريق مسْدود)
+Reifen kontrollieren	check the tires
+Motorhaube öffnen	open the hood
+Spiegel einstellen	adjust mirrors
+Rad/Räder kontrollieren	check the wheel(s)
+Fenster öffnen/schließen	open/close window
+Straßenbahn (die)	tram
+Überholverbot (das)	No passing
+Kupplung/Bremse drücken/treten	Press the clutch/brake
+Einfahrt/Ausfahrt (die)	entrance/exit
+Eingang/Ausgang (der)	entrance/exit
+Verkehrzeichen (die)	traffic sign
+der Stau	traffic jam
+der Unfall	accident
+einsteigen, aussteigen	get in/out
+losfahren
+Ich fahre bei Grün los	to leave, take off
+Kreuzung (die)	crossroads (Carrefour)
+Tunnel (der)	tunnel
+Bürgersteig, Gehweg (der)	sidewalk (trottoir)
+Brücke (die)	bridge
+Schiene (die)	rail
+Beschleunigungsstreifen (der) /Beschleunigungsspur (die)	acceleration lane
+Verzögerungsstreifen(der) /Verzögerungsspur (die)	deceleration lane
+Schrittgeschwindigkeit (die)	walking speed
+Verkehrsberuhigter Bereich	low traffic area
+Sicherheitsabstand (der)	safe distance
+verbotene Einfahrt	prohibited entry
+Kupplung schleifen	Grind the clutch
+Den Schleifpunkt finden	Find the grinding point
+Andreaskreuz (das)	St. Andrew's Cross
+Bahnübergang (der)	railroad crossing
+Fahrtrichtung (die)	direction of travel
+Querverkehr (der)	cross traffic
+negative/positive Beschilderung	signage
+toter Winkel (der)	blind spot (نقطة عمياء)
+Gaspedal (das), Gas (das)	gas pedal, accelerator
+Bremse (die), Bremspedal (das)	brake pedal (frein)
+Kupplung (die)	clutch (embrayage)
+Handbremse (die)	handbrake
+Lenkung (die) )/Lenkrad (das)	steering/steering wheel
+Tachometer (der)	speedometer
+Blinker (der)	indicator (clignotant)
+Tür (die)	door
+Türgriff (der)	door handle, door knob
+Schalthebel (der)	gear lever
+Schaltknüppel (der)	gear shift
+Autoschlüssel (der)	car key
+Autorad (das)	car wheel
+Sicherheitsgurt (der), Sitzgurt (der), Haltegurt (der)	seat belt
+Hupe (die)	horn (klaxon)
+Innenspiegel (der)	interior mirror
+Außenspiegel (der)	wing mirror
+Rückspiegel (der)	rear view mirror (rétroviseur)
+Seitenspiegel (der)	side mirror (rétroviseur extérieur)
+Sitz (der)	seat
+Rücksitz (der)	back seat
+Haube (die)	hood
+Scheibenwischer (der)	windshield wiper (Essuie-glace)
+Warnblinker (der)	warning lights
+Warnblinklicht (das)	hazard warning lights (4 phares, ضوء تحذير الخطر)
+Kofferraum (der)	boot, trunk (malle)
+Auto (das)	car
+Fahrschule (die)	driving school
+Benzin (das)	petrol (essence)
+Benzintank (der)	petrol tank
+Radio (das)	radio
+Heizung (die)	heating
+Nummerntafel (die)	number board
+Batterie (die)	battery
+Reifen (der)	tire (pneu)
+Luftfilter (der)	air filter
+Klimaanlage (die)	air conditioner
+Motor (der)	motor
+Motoröl (das)	motor oil
+Öl (das)	oil
+Lichtschalter (der)	light switch
+Windschutzscheibe (die)	windshield (pare-brise)
+Armaturenbrett (das)	dashboard (tableau de bord)
+Auspuff (der)	exhaust pipe (Échappement)
+Kopfstütze (die )	headrest (appui-tête)
+Sonnenblende (die)	sun visor (pare-soleil)
+Nummernschild (das)	number plate (Plaque d'immatriculation, matricule)
+Dach (das)	roof
+Zündschloss (das)	ignition lock (Serrure de contact, قفل الإشعال)
+Radkappe (die)	hubcap
+Kühlergrill (der)	radiator grille
+Scheinwerfer (der)	headlight (phare)
+Kotflügel (der)	fender
+Seitenfenster (das)	side window
+Heckscheibe (die)	rear window (fenêtre arrière)
+Tankdeckel	fuel cap (Bouchon du réservoir d'essence)
+Rücklicht (das)	rear light (Feu arrière)
+Stoßstange (die)	bumper (pare-chocs)
+Vorderrad (das)	front wheel (roue avant)
+Hinterrad (das)	rear wheel (roue arrière)
+Antenne (die)	antenna
+Ersatzrad (das)	spare wheel (Roue de secours)
+Bremslicht, Stopplicht (das)	brake light
+Kilometerzähler (der)	odometer
+Temperaturanzeige (die)	temperature indicator/gauge
+Drehzahlmesser (der)	Tachometer
+Geschwindigkeitsmesser (der)	speedometer
+Anzeige (die)	display
+Tankanzeige (die)	fuel gauge
+Kilometerstand (der)	mileage (kilométrage)
+Gangschaltung (die)	gear shift (changement de vitesse9
+Fußmatte (die)	doormat
+Lüftung	ventilation, airing
+Lautsprecher (der)	loudspeaker
+Seitenablage (die)	Side shelf (Tablette latérale)
+Fensterheber (der)	Window regulator
+Schneekette (die)	snow chain
+Automatikgetriebe(das)	automatic transmission
+Abgas (das)	exhaust gas
+Verkehrskegel (der)	traffic cone
+Warndreieck (das)	warning triangle
+Wagenheber (der)	car jack
+Erste-Hilfe-Koffer (der)	first aid box
+Autokennzeichen / Kennzeichen (das)	license plate
+Kindersitz (der)	child seat
+Tankklappe (die)	Fuel filler flap (غطاء فتحة تعبئة الوقود)
+Heckklappe (die)	tailgate
+Abblendlicht (das)	dimmed headlights (الضّوء المنخفض)
+Standlicht (das)	parking light (ضوء الوقوف)
+Nebelscheinwerfer (der)	fog light (أضواء الضّباب الأماميّة)
+Nebelschlussleuchte	rear fog light (أضواء الضّباب الخلْفيّة)
+Fernlicht (das)	high beam (ضوء العالي)
+Türöffner (der)	door opener
+Lauffläche ( die)	tread
+erster/zweiter/dritter Gang	first/second/third gear
+das Auto; das Fahrzeug	car
+der Krankenwagen; der Rettungswagen; die Ambulanz;	ambulance
+das Motorrad	motorbike
+das Fahrrad	bike
+der Bus	bus
+der Zug	train
+der ICE	intercity express train
+die Bahn	train
+die Straßenbahn	tram
+das Flugzeug	airplane
+der Hubschrauber	helicopter
+der Jet	jet
+das Luftschiff	airship (منطاد)
+die Rakete	rocket; missile
+das Raumschiff	spaceship (السفينة الفضائية)
+das Schiff	ship
+das Boot	Boat
+die Yacht	yacht
+das U-Boot; das Unterseeboot	submarine
+der Wohnwagen	caravan
+der Anhänger	trailer (المقطورة)
+der Abschleppwagen	tow truck (Remorque, شاحنة السحب)
+das Taxi	taxi
+der Traktor	tractor
+der Bagger	excavator (تراكس)
+das Verkehrszeichen, die Verkehrszeichen	traffic sign; traffic signs
+das Lichtzeichen; die Lichtzeichen	Light sign; Light signs
+der Schild	shield (درع)
+die Ampel;
+an der Ampel	traffic light;
+at the traffic light
+der Pfeil;
+grüner Pfeil; roter Pfeil	arrow;
+green arrow; red arrow
+die Kreuzung;
+an der Kreuzung	crossroads (Carrefour);
+at the crossroads
+die Einmündung	T-junction
+der Kreisverkehr	roundabout; Rond point
+die Einfahrt; die Ausfahrt	entrance/exit
+der Eingang; der Ausgang	entrance/exit
+die Einbahnstraße	one-way street
+die Kraftfahrstraße	highway
+die Autobahn	highway
+der Vorrang;
+Vorrang des Gegenverkehrs	priority;
+Priority of oncoming traffic
+die Vorfahrt	priority; right of way
+der Vorfahrtsschild; die Vorfahrtsschilder	the right of way sign
+Vorfahrt gewähren	give way
+die Vorfahrtsstraße	priority road (طريق الأولوية)
+"Ende der Vorfahrtsstraße"- Zeichen	"End of priority road "sign
+die abknickende Vorfahrt	kinking priority road (طريق الأولوية الملتوية)
+Halt Vorfahrt gewähren; das Stoppschild	Stop! Give way; Stop sign
+das Überholverbot	No passing
+die Sackgasse	dead end street (impasse, طريق مسْدود)
+abgesenkter Bordstein	lowered curb (رصيف منخفض)
+der Fahrstreifen	lane
+die Spur	lane (Piste)
+der Fußgänger	pedestrian (piéton)
+der Radfahrer	cyclist
+die Fußgängerzone	pedestrian zone (Zone piétonne)
+die Haltestelle	bus stop
+die Haltelinie	stop line
+die Sichtlinie	line of sight
+die Wartelinie	waiting line
+die Vollbremsung; die Gefahrenbremsung	emergency braking (Freinage d'urgence)
+der Schulterblick	Look over the shoulder
+der Gegenverkehr	oncoming/opposite traffic
+der Abstand	distance
+die Vorsicht	caution (careful)
+die Schranke; die Barriere	barrier
+die Geschwindigkeit	speed
+die Kurve; die Kurven	curve
+der Querverkehr; der Längsverkehr	cross traffic; longitudinal traffic
+der Waldweg	forest path
+der Feldweg	field path; (طريق ترابي)
+die Weisung;
+die Weisungen von Polizeibeamten	instruction
+the instructions of police officers
+die Lücke	gap; space (écart)
+der Verkehrsknotenpunkt	traffic junction
+der Platzbedarf	required road space
+die Fahrweise	driving style
+die Verwechslungsgefahr	risk of confusion
+überfahrbar	can be driven over
