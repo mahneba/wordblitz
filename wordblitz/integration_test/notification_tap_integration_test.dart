@@ -67,7 +67,7 @@ void main() {
 
   tearDown(() async {
     // Drain any unconsumed notification state between tests.
-    NotificationService.consumePendingWordId();
+    NotificationService.consumePendingWordAndSetId();
     await db.close();
   });
 
