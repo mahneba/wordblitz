@@ -92,6 +92,18 @@ class AppDatabase extends _$AppDatabase {
     return query.get();
   }
 
+  /// Returns N random words (unordered). Used for alarm batch caching
+  /// where variety matters more than review order.
+  Future<List<WordPair>> getRandomWordBatch({int? setId, int limit = 20}) async {
+    final query = select(wordPairs)
+      ..orderBy([(w) => OrderingTerm.random()])
+      ..limit(limit);
+    if (setId != null) {
+      query.where((w) => w.setId.equals(setId));
+    }
+    return query.get();
+  }
+
   /// Advance nextReviewDate by [by] without touching any SM-2 fields.
   /// Used by the background notification task to avoid showing the same word
   /// on every run before the user has had a chance to study it.

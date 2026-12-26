@@ -5,6 +5,7 @@ import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wordblitz/data/db/database.dart';
 import 'package:wordblitz/services/notification_service.dart';
+import 'package:wordblitz/services/alarm_service.dart';
 import 'package:wordblitz/services/widget_service.dart';
 import 'package:wordblitz/ui/home/home_screen.dart';
 import 'package:wordblitz/ui/import/import_screen.dart';
@@ -59,6 +60,7 @@ void main() async {
 
   await NotificationService.init();
   await WidgetService.init();
+  await AlarmService.init();
   await Workmanager().initialize(callbackDispatcher);
 
   // Re-register the periodic task on every launch so it survives app restarts.
@@ -72,6 +74,9 @@ void main() async {
       keepExisting: true,
     );
   }
+
+  // Reschedule exact alarms after reboot (Samsung path)
+  await AlarmService.rescheduleAfterReboot();
 
   runApp(
     Provider<AppDatabase>(

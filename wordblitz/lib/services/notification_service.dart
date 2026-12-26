@@ -1,10 +1,9 @@
-
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:flutter/foundation.dart' show visibleForTesting;
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:wordblitz/data/db/database.dart';
+import 'package:wordblitz/services/alarm_service.dart';
 import 'package:workmanager/workmanager.dart';
 
 class NotificationService {
@@ -34,9 +33,7 @@ class NotificationService {
     handleTapPayload(response.payload);
   }
 
-  /// Processes a raw notification payload string — visible for testing.
-  /// In production this is called via [_onNotificationTapped].
-  @visibleForTesting
+  /// Processes a raw notification payload string.
   static void handleTapPayload(String? payload) {
     if (payload != null) {
       try {
@@ -133,6 +130,12 @@ class NotificationService {
     int intervalMinutes = 15,
     bool keepExisting = false,
   }) async {
+    // Samsung / Doze workaround: prefer exact alarms, fall back to WorkManager if denied
+    if (await AlarmService.isSamsungDevice) {
+      final scheduled = await scheduleAlarmFallback(intervalMinutes);
+      if (scheduled) return;
+    }
+
     if (!keepExisting) {
       await Workmanager().cancelByUniqueName('word_task');
     }
@@ -147,8 +150,14 @@ class NotificationService {
     );
   }
 
+  /// Use AlarmManager exact alarms instead of WorkManager (Samsung fallback).
+  static Future<bool> scheduleAlarmFallback(int intervalMinutes) async {
+    return AlarmService.scheduleRepeating(intervalMinutes);
+  }
+
   static Future<void> cancelAll() async {
     await Workmanager().cancelAll();
+    await AlarmService.cancel();
     await _plugin.cancelAll();
   }
 }

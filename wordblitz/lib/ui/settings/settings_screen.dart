@@ -1,9 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:wordblitz/data/db/database.dart';
 import 'package:wordblitz/services/notification_service.dart';
-import 'package:wordblitz/services/widget_service.dart';
+import 'package:wordblitz/services/alarm_service.dart';
 
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
@@ -17,6 +15,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
   int _intervalMinutes = 15;
   TimeOfDay _startTime = const TimeOfDay(hour: 7, minute: 0);
   TimeOfDay _endTime = const TimeOfDay(hour: 23, minute: 45);
+  bool _isSamsung = false;
 
   @override
   void initState() {
@@ -26,6 +25,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
   Future<void> _load() async {
     final prefs = await SharedPreferences.getInstance();
+    final isSamsung = await AlarmService.isSamsungDevice;
     setState(() {
       _notificationsEnabled = prefs.getBool('notif_enabled') ?? true;
       _intervalMinutes = prefs.getInt('notif_interval') ?? 15;
@@ -37,6 +37,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
         hour: prefs.getInt('notif_end_h') ?? 23,
         minute: prefs.getInt('notif_end_m') ?? 45,
       );
+      _isSamsung = isSamsung;
     });
   }
 
@@ -126,6 +127,23 @@ class _SettingsScreenState extends State<SettingsScreen> {
           ),
 
           const Divider(),
+
+          // ── Samsung optimization indicator ────────────────────────────
+          if (_isSamsung)
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+              child: Card(
+                color: Theme.of(context).colorScheme.primaryContainer,
+                child: const ListTile(
+                  leading: Icon(Icons.check_circle, color: Colors.green),
+                  title: Text('Samsung optimization active'),
+                  subtitle: Text(
+                    'Using exact alarms instead of WorkManager to ensure '
+                    'notifications fire reliably on Samsung devices.',
+                  ),
+                ),
+              ),
+            ),
 
           // ── About ──────────────────────────────────────────────────────
           _SectionHeader('About'),
