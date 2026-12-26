@@ -23,7 +23,8 @@ WordBlitz is a Flutter Android vocabulary flashcard app designed for passive and
 
 - **Periodic Notifications & Quiet Hours (`Settings` tab)**
   - Background delivery via `workmanager` + `flutter_local_notifications`.
-  - Configurable notification toggle, repeat interval (default: 15 minutes), and active/quiet hours window (default: 07:00–23:45).
+  - **Samsung / One UI Exact Alarm Fallback**: On Samsung devices, `AlarmService` and native `AlarmReceiver.kt` chain `AlarmManager` exact alarms (`setExactAndAllowWhileIdle`) using a pre-cached batch of 20 words in `SharedPreferences` so notifications survive aggressive Doze restrictions (with automatic fallback to `workmanager` if `SCHEDULE_EXACT_ALARM` is not granted).
+  - Configurable notification toggle, repeat interval (default: 15 minutes), active/quiet hours window (default: 07:00–23:45), and a Samsung optimization status indicator in Settings.
 
 - **Android Home Screen Widget**
   - Native `AppWidgetProvider` (`WordWidgetProvider.kt`) displaying the current term and definition.
@@ -38,7 +39,7 @@ WordBlitz is a Flutter Android vocabulary flashcard app designed for passive and
 | Framework | Flutter (Dart `>=3.0.0 <4.0.0`) |
 | Local Database | SQLite via `drift` + `sqlite3_flutter_libs` |
 | State Management | `provider` |
-| Background Tasks | `workmanager` |
+| Background Tasks | `workmanager` + Android `AlarmManager` (`AlarmService` / `AlarmReceiver` for Samsung devices) |
 | Notifications | `flutter_local_notifications` |
 | Home Screen Widget | `home_widget` + Android Kotlin (`WordWidgetProvider`, `UnlockReceiver`) |
 | Text-to-Speech | `flutter_tts` |
@@ -69,6 +70,7 @@ WordBlitz is a Flutter Android vocabulary flashcard app designed for passive and
     │   ├── domain/
     │   │   └── spaced_repetition.dart  # SM-2 algorithm implementation
     │   ├── services/
+    │   │   ├── alarm_service.dart      # Samsung exact-alarm fallback & word batch caching
     │   │   ├── notification_service.dart
     │   │   └── widget_service.dart
     │   └── ui/
@@ -80,7 +82,8 @@ WordBlitz is a Flutter Android vocabulary flashcard app designed for passive and
     │   └── app/src/main/
     │       ├── AndroidManifest.xml
     │       ├── kotlin/com/wordblitz/app/
-    │       │   ├── MainActivity.kt
+    │       │   ├── AlarmReceiver.kt         # Exact alarm BroadcastReceiver (Samsung/Doze)
+    │       │   ├── MainActivity.kt          # MethodChannel for com.wordblitz.app/alarm
     │       │   ├── UnlockReceiver.kt
     │       │   └── WordWidgetProvider.kt
     │       └── res/                 # Widget layout, drawables, and app icons
